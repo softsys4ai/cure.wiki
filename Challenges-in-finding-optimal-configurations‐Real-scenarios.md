@@ -5,3 +5,5 @@
 - [Smac planner constantly switching between two alternatives routes due to incorrect replanning rate](https://github.com/ros-planning/navigation2/issues/2085)
 - [Robot behavior changed after switching ROS1 to ROS2 and required re-tuning the configuration](https://github.com/ros-planning/navigation2/issues/2060)
 - [Planner is failing and requires tuning. After tuning the parameter for 5-6 hours, the issue still existed](https://github.com/ros-planning/navigation2/issues/2439)
+- [The robot move slow and the user is seeking correct configurations](https://github.com/ros-planning/navigation2/issues/2332)
+- [User is not getting desired performance and seeking correct configurations](https://github.com/ros-planning/navigation2/issues/1492)
