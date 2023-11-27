@@ -1,1 +1,1 @@
-Navigation task: Seeking for (Automatic Parameter Tuning)[https://github.com/ros-planning/navigation2/issues/1276]
+Navigation task: Seeking for [Automatic Parameter Tuning](https://github.com/ros-planning/navigation2/issues/1276)
